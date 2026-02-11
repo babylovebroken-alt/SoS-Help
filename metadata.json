@@ -1,0 +1,8 @@
+{
+  "name": "SOS Emergency Help - Full Stack & Compliance Dashboard",
+  "description": "A comprehensive SOS emergency application dashboard providing real-time location tracking, emergency contact management, and a complete Android/Kotlin developer package compliant with Google Play policies.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
