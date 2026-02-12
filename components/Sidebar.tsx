@@ -7,7 +7,8 @@ import {
   Code2, 
   Gavel, 
   Bell,
-  Lock
+  Lock,
+  Zap
 } from 'lucide-react';
 import { AppTab } from '../types';
 
@@ -22,6 +23,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => {
     { id: AppTab.SOS_INTERFACE, label: 'SOS Interface', icon: <ShieldAlert size={20} /> },
     { id: AppTab.CONTACTS, label: 'Emergency Contacts', icon: <Users size={20} /> },
     { id: AppTab.DEVELOPER_DOCS, label: 'Developer Package', icon: <Code2 size={20} /> },
+    { id: AppTab.API_INTEGRATION, label: 'API Integration', icon: <Zap size={20} /> },
     { id: AppTab.COMPLIANCE, label: 'Policy & Compliance', icon: <Gavel size={20} /> },
     { id: AppTab.PRIVACY, label: 'Privacy Policy', icon: <Lock size={20} /> },
   ];
@@ -35,7 +37,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => {
         <h1 className="text-xl font-bold text-white">SOS Help</h1>
       </div>
 
-      <nav className="flex-1 space-y-2">
+      <nav className="flex-1 space-y-2 overflow-y-auto pr-2 custom-scrollbar">
         {menuItems.map((item) => (
           <button
             key={item.id}

@@ -34,5 +34,6 @@ export enum AppTab {
   CONTACTS = 'contacts',
   DEVELOPER_DOCS = 'dev_docs',
   COMPLIANCE = 'compliance',
-  PRIVACY = 'privacy'
+  PRIVACY = 'privacy',
+  API_INTEGRATION = 'api_integration'
 }

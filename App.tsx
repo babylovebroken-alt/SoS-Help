@@ -1,8 +1,10 @@
+
 import React, { useState, useEffect } from 'react';
 import Sidebar from './components/Sidebar';
 import { SOSInterface } from './components/SOSInterface';
 import DeveloperPackage from './components/DeveloperPackage';
 import ComplianceCenter from './components/ComplianceCenter';
+import APIIntegration from './components/APIIntegration';
 import { AppTab, Contact } from './types';
 import { Users, Phone, Trash2, Plus, Info, Activity, ShieldCheck, X } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
@@ -189,6 +191,7 @@ const App: React.FC = () => {
           {activeTab === AppTab.SOS_INTERFACE && <SOSInterface contacts={contacts} />}
           {activeTab === AppTab.CONTACTS && renderContacts()}
           {activeTab === AppTab.DEVELOPER_DOCS && <DeveloperPackage />}
+          {activeTab === AppTab.API_INTEGRATION && <APIIntegration />}
           {activeTab === AppTab.COMPLIANCE && <ComplianceCenter />}
           {activeTab === AppTab.PRIVACY && renderPrivacy()}
         </div>
